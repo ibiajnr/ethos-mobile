@@ -15,6 +15,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 # Patterns for sensitive files that should never be committed
 SENSITIVE_PATTERNS = [
     "gradle.properties",
